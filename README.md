@@ -71,7 +71,17 @@ Die Nachnutzung setzt auf quelloffene Werkzeuge und dokumentierte Schnittstellen
 | Repository | Was du dort findest |
 | --- | --- |
 | [360°-Laborscan mit Spirula Studio](https://github.com/Vaessenlu/Hybricks-Spirula-Studio-360) · Lukas Vaessen | Dokumentierter Hybricks-Scan mit der DJI Osmo 360 und Spirula Studio. Von der originalen `.OSV` über Bildauswahl, Masken und Rekonstruktion bis zum Splat-Export. [Bebilderte Klickanleitung](https://github.com/Vaessenlu/Hybricks-Spirula-Studio-360/blob/main/docs/klickanleitung.md) |
-| [Hybricks Guides](https://github.com/MaherRayes/hybricks-guides) · Maher Rayes | Schritt-für-Schritt-Anleitungen zu Kameraeinstellungen, Aufnahmen mit Smartphone, 360°-Kamera und PortalCam, der Verarbeitung mit verschiedenen Programmen und dem Import von Gaussian Splats in Unity. |
+| [Kameraeinstellungen](https://github.com/hochschule-pforzheim/hybricks-kameraeinstellungen) · Maher Rayes | Smartphone und 360°-Kamera für Gaussian Splatting einstellen. |
+| [Aufnahmen mit 360°-Kamera](https://github.com/hochschule-pforzheim/hybricks-360-kamera-aufnahme) · Maher Rayes | Räume und Objekte mit einer 360°-Kamera aufnehmen. |
+| [Aufnahmen mit PortalCam](https://github.com/hochschule-pforzheim/hybricks-portalcam-aufnahme) · Maher Rayes | Räume und Objekte mit der XGRIDS PortalCam scannen. |
+| [Aufnahmen mit Smartphone](https://github.com/hochschule-pforzheim/hybricks-smartphone-aufnahme) · Maher Rayes | Räume und Objekte mit Smartphone-Video erfassen. |
+| [PortalCam und LCC Studio](https://github.com/hochschule-pforzheim/hybricks-portalcam-lcc-studio) · Maher Rayes | Scans in LCC Studio verarbeiten und für Unity exportieren. |
+| [Rekonstruktion mit Postshot](https://github.com/hochschule-pforzheim/hybricks-postshot-anleitung) · Maher Rayes | Aus Videos Gaussian Splats erstellen und exportieren. |
+| [Rekonstruktion mit Spirula Studio](https://github.com/hochschule-pforzheim/hybricks-spirula-studio-anleitung) · Maher Rayes | Datensätze vorbereiten, trainieren und als Splat exportieren. |
+| [Rekonstruktion mit SplatFlow](https://github.com/hochschule-pforzheim/hybricks-splatflow-anleitung) · Maher Rayes | Gaussian Splats mit dem quelloffenen SplatFlow-Workflow erstellen. |
+| [Gaussian Splats in Unity](https://github.com/hochschule-pforzheim/hybricks-unity-gaussian-splatting) · Maher Rayes | PLY-Dateien mit LeanSplat importieren und einen WebGPU-Build erstellen. |
 | [Hybricks-Splatflow](https://github.com/MaherRayes/Hybricks-Splatflow) | Quelloffener Workflow für Foto- und Videomaterial mit Sharp Frames, COLMAP und LichtFeld Studio. [Deutsche und englische Dokumentation](https://github.com/Vaessenlu/Hybricks-Splatflow) |
 | [LeanSplat](https://github.com/MaherRayes/LeanSplat) | Unity-Plugin für Gaussian Splatting, das Mahers Anleitung zum Unity-Import und WebGPU-Build verwendet. |
 | [Hybricks Lab Downloads](https://github.com/Vaessenlu/hybricks-lab-downloads) | Veröffentlichte Windows-Pakete der beiden Lehrdemonstratoren. |
+
+[Originalsammlung der neun Anleitungen von Maher Rayes](https://github.com/MaherRayes/hybricks-guides)
