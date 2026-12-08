@@ -1,20 +1,23 @@
 # HYBRICKS – Hybride Bausteine für immersive Lehrlabore
 
-**Hybrids** ist die zentrale Projektübersicht für HYBRICKS an der Hochschule Pforzheim. Im Projekt entstehen digitale Zwillinge medizintechnischer Lehrlabore, zwei interaktive Versuche und Anleitungen, mit denen andere Hochschulen eigene Lehrlabore digitalisieren können.
+HYBRICKS entwickelt an der Hochschule Pforzheim digitale Zwillinge medizintechnischer Lehrlabore. Wir haben einen hybriden EKG-Versuch und einen virtuellen Versuch zur kamerabasierten Pulsmessung (rPPG) umgesetzt. Dieses Repository bündelt die Projektergebnisse und die Anleitungen, mit denen andere Hochschulen die Vorgehensweisen nachbauen können.
+
+## Projektträger und Beteiligte
+
+Die **Hochschule Pforzheim** führt HYBRICKS durch. Die **Stiftung Innovation in der Hochschullehre** fördert das Projekt in der Förderlinie **Freiraum 2025**. Das Projekt läuft vom **1. April 2025 bis zum 31. März 2027**.
+
+| Person | Rolle im Projekt |
+| --- | --- |
+| Prof. Dr.-Ing. Benno Dömer | Projektleitung · Medizintechnik |
+| Prof. Dr.-Ing. Stefan Kray | Projektleitung · Smart Systems & Services |
+| Maher Rayes | Projektmitarbeit |
+| Lukas Vaessen | Projektmitarbeit |
+
+[Projektübersicht der Hochschule Pforzheim](https://www.hs-pforzheim.de/forschung/institute/institut_fuer_angewandte_forschung_iaf/forschungsprojekte) · [IAF-Jahresbericht 2025](https://www.hs-pforzheim.de/fileadmin/user_upload/uploads_redakteur/Forschung/IAF/Dokumente/Jahresberichte/HSPF_Jahresbericht_2025_oeffentlich.pdf#page=33) · [Projektprofil im Transferkiosk](https://transferkiosk.net/p/101057)
 
 ## Herausforderung und Ziel
 
 Geräte, Räume und betreute Termine begrenzen die Zeit, in der Studierende im Präsenzlabor üben können. HYBRICKS macht ausgewählte Versuchsabläufe vor und nach dem Termin auf dem eigenen Rechner zugänglich. Studierende können den Raum und die Geräte kennenlernen, typische Handgriffe wiederholen und beobachten, wie sich ihre Entscheidungen auf die gemessenen Signale auswirken. Lehrende können die virtuellen Aufgaben zur Vorbereitung, als Ergänzung am Labortermin oder zur Nachbereitung einsetzen.
-
-| | |
-| --- | --- |
-| Hochschule | Hochschule Pforzheim |
-| Projektleitung | Prof. Dr. Benno Dömer und Prof. Dr. Stefan Kray |
-| Förderung | Stiftung Innovation in der Hochschullehre, Förderlinie Freiraum 2025 |
-| Laufzeit | 1. April 2025 bis 31. März 2027 |
-| Zielgruppen | Studierende, Lehrende und Laborteams in der Medizintechnik und verwandten Fächern |
-
-[Projektübersicht der Hochschule Pforzheim](https://www.hs-pforzheim.de/forschung/institute/institut_fuer_angewandte_forschung_iaf/forschungsprojekte) · [IAF-Jahresbericht 2025](https://www.hs-pforzheim.de/fileadmin/user_upload/uploads_redakteur/Forschung/IAF/Dokumente/Jahresberichte/HSPF_Jahresbericht_2025_oeffentlich.pdf#page=33)
 
 ## Die beiden Lehrversuche
 
@@ -30,17 +33,12 @@ Der zweite Versuch überträgt ein bestehendes Praktikum zur Remote-Photoplethys
 
 Photorealistische Räume entstehen aus Foto- oder Videoaufnahmen mit **3D Gaussian Splatting**. Der Scan bildet die sichtbare Laborumgebung ab. Bedienbare Geräte, Aufgaben, Rückmeldungen und Kollisionen werden in der Lehranwendung eingerichtet. Damit lässt sich derselbe Raum für unterschiedliche Versuche verwenden.
 
-Für den **360°-Workflow** wurde im Projekt eine DJI Osmo 360 mit Spirula Studio eingesetzt. Die zwei Objektive erfassen bei einem Rundgang viele Blickrichtungen. Spirula Studio verarbeitet das Bildmaterial zu einer 3D-Szene. Die Kamera liegt bei einem Projektrichtwert von **rund 300 € für die Hardware**. Spirula Studio ist kostenfrei und quelloffen. Die Aufbereitung läuft auf einem Arbeitsrechner. Für die Lehre zählt, ob sich die fertige Szene flüssig auf einem typischen Studierenden-Laptop bedienen lässt. Der zweite Weg zur Raumerfassung nutzt Smartphone-Aufnahmen und SplatFlow.
+Für den **360°-Workflow** haben wir den Laborraum mit einer DJI Osmo 360 aufgenommen und die Originaldatei mit Spirula Studio `v2026.10.30` verarbeitet. Die zwei Objektive erfassen bei einem Rundgang viele Blickrichtungen. Spirula Studio verarbeitet das Bildmaterial zu einer 3D-Szene. Die Kamera liegt bei einem Projektrichtwert von **rund 300 € für die Hardware**. Spirula Studio ist kostenfrei und quelloffen. Die Aufbereitung läuft auf einem Arbeitsrechner. Für die Lehre zählt, ob sich die fertige Szene flüssig auf einem typischen Studierenden-Laptop bedienen lässt. Der zweite Weg zur Raumerfassung nutzt Smartphone-Aufnahmen und SplatFlow.
 
-## Demonstratoren und Repositories
+## Demonstratoren ausprobieren
 
-| Material | Inhalt |
-| --- | --- |
-| [HYBRICKS-Projektwebsite](https://hybricks-lehrlabore.comanderv.chatgpt.site/#demonstrator) | Projektvorstellung und Einstieg in die Browser-Demonstratoren für EKG und rPPG. |
-| [EKG- und PPG-Demonstratoren für Windows](https://github.com/Vaessenlu/hybricks-lab-downloads/releases/tag/windows-2026-10-15) | Lehrprototypen als Windows-x64-Pakete. Die bisherigen Demonstratoren verwenden Unity. |
-| [Hybricks-Splatflow](https://github.com/MaherRayes/Hybricks-Splatflow) | Rekonstruktionspipeline für Foto- und Videomaterial mit Sharp Frames, COLMAP und LichtFeld Studio. |
-| [SplatFlow mit deutscher und englischer Dokumentation](https://github.com/Vaessenlu/Hybricks-Splatflow) | Einrichtung, Eingabedaten und Ablauf zum Nachbauen. |
-| Hybricks-Spirula-Studio-360 | Anleitung zur Kamerawahl, Aufnahme, Rekonstruktion und zum Export. Der Link wird hier ergänzt. |
+- **Browser.** Die Projektwebsite bietet einen Einstieg in die Demonstratoren für EKG und rPPG. [Zum Demonstrator-Bereich](https://hybricks-lehrlabore.comanderv.chatgpt.site/#demonstrator)
+- **Windows.** Beide mit Unity umgesetzten Lehrprototypen stehen als Windows-x64-Pakete bereit. [EKG- und PPG-Demonstratoren herunterladen](https://github.com/Vaessenlu/hybricks-lab-downloads/releases/tag/windows-2026-10-15)
 
 ## Arbeitspakete
 
@@ -56,8 +54,8 @@ Für den **360°-Workflow** wurde im Projekt eine DJI Osmo 360 mit Spirula Studi
 
 ## Bisherige Ergebnisse
 
-- **Raumerfassung.** Eine veröffentlichte Pilotstudie verglich drei Wege der 3D-Rekonstruktion mit fünf Personen, die die Werkzeuge zum ersten Mal nutzten. Untersucht wurden Bedienbarkeit, Arbeitsaufwand und wahrgenommene Rekonstruktionsqualität. [Rayes, Vaessen, Dömer und Kray (2026), *Accessible Digital Twins for Medical Laboratories with 3D Gaussian Splatting*](https://doi.org/10.1515/cdbme-2026-0209)
-- **Einsatz in der Lehre.** In einer explorativen EKG-Erprobung mit 13 Studierenden erhielt die Visualisierung der Messung positive Rückmeldungen. Deutlichere Markierungen und präzisere Arbeitsaufträge wurden als Verbesserungen identifiziert. Die kleine Erhebung beschreibt die wahrgenommene Vorbereitung und das Erleben der Studierenden.
+- **Raumerfassung.** Eine veröffentlichte Pilotstudie verglich SplatFlow, Postshot und XGRIDS PortalCam mit fünf Personen, die die Werkzeuge zum ersten Mal nutzten. Untersucht wurden Bedienbarkeit, Arbeitsaufwand und wahrgenommene Rekonstruktionsqualität. [Rayes, Vaessen, Dömer und Kray (2026), *Accessible Digital Twins for Medical Laboratories with 3D Gaussian Splatting*](https://doi.org/10.1515/cdbme-2026-0209)
+- **Einsatz in der Lehre.** Im Rahmen der Bachelorarbeit von Biagio Macchia nahmen 13 Studierende an der EKG-Erprobung teil, sieben mit virtueller Vorbereitung und sechs in der Vergleichsgruppe. In der explorativen Erhebung erhielt die Visualisierung der Messung positive Rückmeldungen. Deutlichere Markierungen und präzisere Arbeitsaufträge wurden als Verbesserungen identifiziert. Die kleine Erhebung beschreibt die wahrgenommene Vorbereitung und das Erleben der Studierenden.
 
 ## Nachnutzung an anderen Hochschulen
 
@@ -67,3 +65,13 @@ Für den **360°-Workflow** wurde im Projekt eine DJI Osmo 360 mit Spirula Studi
 4. **Auf einem üblichen Studierenden-Rechner testen.** Ladezeit, Bedienbarkeit und Verständlichkeit der Aufgaben mit der Zielgruppe prüfen. Die Pakete für die vorhandenen Demonstratoren richten sich an Desktop-Rechner und Laptops mit Maus und Tastatur.
 
 Die Nachnutzung setzt auf quelloffene Werkzeuge und dokumentierte Schnittstellen. Für Software, Modelle, Aufnahmen und Lehrmaterialien gelten die jeweiligen Lizenz- und Freigabehinweise der verlinkten Veröffentlichungen.
+
+## Anleitungen und Repositories
+
+| Repository | Was du dort findest |
+| --- | --- |
+| [360°-Laborscan mit Spirula Studio](https://github.com/Vaessenlu/Hybricks-Spirula-Studio-360) · Lukas Vaessen | Dokumentierter Hybricks-Scan mit der DJI Osmo 360 und Spirula Studio. Von der originalen `.OSV` über Bildauswahl, Masken und Rekonstruktion bis zum Splat-Export. [Bebilderte Klickanleitung](https://github.com/Vaessenlu/Hybricks-Spirula-Studio-360/blob/main/docs/klickanleitung.md) |
+| [Hybricks Guides](https://github.com/MaherRayes/hybricks-guides) · Maher Rayes | Schritt-für-Schritt-Anleitungen zu Kameraeinstellungen, Aufnahmen mit Smartphone, 360°-Kamera und PortalCam, der Verarbeitung mit verschiedenen Programmen und dem Import von Gaussian Splats in Unity. |
+| [Hybricks-Splatflow](https://github.com/MaherRayes/Hybricks-Splatflow) | Quelloffener Workflow für Foto- und Videomaterial mit Sharp Frames, COLMAP und LichtFeld Studio. [Deutsche und englische Dokumentation](https://github.com/Vaessenlu/Hybricks-Splatflow) |
+| [LeanSplat](https://github.com/MaherRayes/LeanSplat) | Unity-Plugin für Gaussian Splatting, das Mahers Anleitung zum Unity-Import und WebGPU-Build verwendet. |
+| [Hybricks Lab Downloads](https://github.com/Vaessenlu/hybricks-lab-downloads) | Veröffentlichte Windows-Pakete der beiden Lehrdemonstratoren. |
